@@ -97,6 +97,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/eslint-parser@npm:^7.28.6":
+  version: 7.29.13
+  resolution: "@babel/eslint-parser@npm:7.29.13"
+  dependencies:
+    "@nicolo-ribaudo/eslint-scope-5-internals": "npm:5.1.1-v1"
+    eslint-visitor-keys: "npm:^2.1.0"
+    semver: "npm:^6.3.1"
+  peerDependencies:
+    "@babel/core": ^7.11.0
+    eslint: ^7.5.0 || ^8.0.0 || ^9.0.0
+  checksum: 10c0/b8dc7912871324b47bd2e10eafc877438288cdbe2045f829ed445c1fa75d1f4fcf57ac1042b75c8404af5085482db1aaabe18bb0095332bcb78bf69f29b56da2
+  languageName: node
+  linkType: hard
+
 "@babel/generator@npm:^7.26.10, @babel/generator@npm:^7.27.0":
   version: 7.27.0
   resolution: "@babel/generator@npm:7.27.0"
@@ -2020,6 +2034,15 @@ __metadata:
     "@jridgewell/resolve-uri": "npm:^3.1.0"
     "@jridgewell/sourcemap-codec": "npm:^1.4.14"
   checksum: 10c0/3d1ce6ebc69df9682a5a8896b414c6537e428a1d68b02fcc8363b04284a8ca0df04d0ee3013132252ab14f2527bc13bea6526a912ecb5658f0e39fd2860b4df4
+  languageName: node
+  linkType: hard
+
+"@nicolo-ribaudo/eslint-scope-5-internals@npm:5.1.1-v1":
+  version: 5.1.1-v1
+  resolution: "@nicolo-ribaudo/eslint-scope-5-internals@npm:5.1.1-v1"
+  dependencies:
+    eslint-scope: "npm:5.1.1"
+  checksum: 10c0/75dda3e623b8ad7369ca22552d6beee337a814b2d0e8a32d23edd13fcb65c8082b32c5d86e436f3860dd7ade30d91d5db55d4ef9a08fb5a976c718ecc0d88a74
   languageName: node
   linkType: hard
 
@@ -6885,18 +6908,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ember-cli-dependency-checker@npm:^3.3.1":
-  version: 3.3.3
-  resolution: "ember-cli-dependency-checker@npm:3.3.3"
+"ember-cli-dependency-checker@npm:^3.4.0":
+  version: 3.4.0
+  resolution: "ember-cli-dependency-checker@npm:3.4.0"
   dependencies:
-    chalk: "npm:^2.4.2"
+    "@babel/eslint-parser": "npm:^7.28.6"
+    chalk: "npm:^4.1.2"
     find-yarn-workspace-root: "npm:^2.0.0"
     is-git-url: "npm:^1.0.0"
     resolve: "npm:^1.22.0"
-    semver: "npm:^5.7.1"
+    semver: "npm:^7.7.4"
   peerDependencies:
     ember-cli: ^3.2.0 || >=4.0.0
-  checksum: 10c0/8afebdbf5e89986eb0d2c66db06360c2338899faa1846a124bba84aee83966ffc83d283c065fe75e88ac7a055cf8471ed4bbd6f16d07007ff0f4f8b33d1806a5
+  checksum: 10c0/a8d9f3cee68f027cd84d76634090e7797d4e2931d3a6d40ecc9034f92f8391252bfd0d85f2ab0fcc5e6b94556244292957475943614a39bc3be2aba8e872ac00
   languageName: node
   linkType: hard
 
@@ -7311,7 +7335,7 @@ __metadata:
     ember-auto-import: "npm:^2.13.1"
     ember-cli: "npm:~3.28.6"
     ember-cli-babel: "npm:^7.26.11"
-    ember-cli-dependency-checker: "npm:^3.3.1"
+    ember-cli-dependency-checker: "npm:^3.4.0"
     ember-cli-htmlbars: "npm:^6.3.0"
     ember-cli-inject-live-reload: "npm:^2.1.0"
     ember-cli-sri: "npm:^2.1.1"
@@ -7338,7 +7362,7 @@ __metadata:
     npm-run-all: "npm:^4.1.5"
     prettier: "npm:^2.8.8"
     qunit: "npm:^2.26.0"
-    qunit-dom: "npm:^3.5.0"
+    qunit-dom: "npm:^3.6.0"
     release-it: "npm:^14.14.3"
     release-it-lerna-changelog: "npm:^3.1.0"
     webpack: "npm:^5.113.0"
@@ -8007,6 +8031,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-scope@npm:5.1.1, eslint-scope@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "eslint-scope@npm:5.1.1"
+  dependencies:
+    esrecurse: "npm:^4.3.0"
+    estraverse: "npm:^4.1.1"
+  checksum: 10c0/d30ef9dc1c1cbdece34db1539a4933fe3f9b14e1ffb27ecc85987902ee663ad7c9473bbd49a9a03195a373741e62e2f807c4938992e019b511993d163450e70a
+  languageName: node
+  linkType: hard
+
 "eslint-scope@npm:^4.0.3":
   version: 4.0.3
   resolution: "eslint-scope@npm:4.0.3"
@@ -8014,16 +8048,6 @@ __metadata:
     esrecurse: "npm:^4.1.0"
     estraverse: "npm:^4.1.1"
   checksum: 10c0/a2a3fe5845938ce7cfd2e658c309a9bb27a7f9ce94f0cc447ed5f9fa95b16451556d7e1db4c8e5d2aaa02d02850f5346d23091bbe94f7097412ce846504b4dcc
-  languageName: node
-  linkType: hard
-
-"eslint-scope@npm:^5.1.1":
-  version: 5.1.1
-  resolution: "eslint-scope@npm:5.1.1"
-  dependencies:
-    esrecurse: "npm:^4.3.0"
-    estraverse: "npm:^4.1.1"
-  checksum: 10c0/d30ef9dc1c1cbdece34db1539a4933fe3f9b14e1ffb27ecc85987902ee663ad7c9473bbd49a9a03195a373741e62e2f807c4938992e019b511993d163450e70a
   languageName: node
   linkType: hard
 
@@ -8061,7 +8085,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-visitor-keys@npm:^2.0.0":
+"eslint-visitor-keys@npm:^2.0.0, eslint-visitor-keys@npm:^2.1.0":
   version: 2.1.0
   resolution: "eslint-visitor-keys@npm:2.1.0"
   checksum: 10c0/9f0e3a2db751d84067d15977ac4b4472efd6b303e369e6ff241a99feac04da758f46d5add022c33d06b53596038dbae4b4aceb27c7e68b8dfc1055b35e495787
@@ -14844,7 +14868,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qunit-dom@npm:^3.5.0":
+"qunit-dom@npm:^3.6.0":
   version: 3.6.0
   resolution: "qunit-dom@npm:3.6.0"
   dependencies:
@@ -15929,6 +15953,15 @@ __metadata:
   bin:
     semver: bin/semver.js
   checksum: 10c0/fd603a6fb9c399c6054015433051bdbe7b99a940a8fb44b85c2b524c4004b023d7928d47cb22154f8d054ea7ee8597f586605e05b52047f048278e4ac56ae958
+  languageName: node
+  linkType: hard
+
+"semver@npm:^7.7.4":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10c0/bf0a4d16eb067e5391323649e46b4a268644d7f8ee88e37c7668d35e861ec145b6e7df576d898007fc0d9a2cedcbc33f71460aa3bbea18eedfa5af58c064d7fe
   languageName: node
   linkType: hard
 

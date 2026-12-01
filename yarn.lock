@@ -4512,7 +4512,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"broccoli-funnel@npm:^3.0.3, broccoli-funnel@npm:^3.0.5, broccoli-funnel@npm:^3.0.8":
+"broccoli-funnel@npm:^3.0.5, broccoli-funnel@npm:^3.0.8":
   version: 3.0.8
   resolution: "broccoli-funnel@npm:3.0.8"
   dependencies:
@@ -6591,6 +6591,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"dom-element-descriptors@npm:^0.5.1":
+  version: 0.5.1
+  resolution: "dom-element-descriptors@npm:0.5.1"
+  checksum: 10c0/62503878b8f28ca0d01fbc095722daab060912fbe1ab73416d2cb2beead1f4d89f790986b21a3034949311c3b32272e26244bd1c14b3400dab2661e4f9a86fca
+  languageName: node
+  linkType: hard
+
 "domain-browser@npm:^1.1.1":
   version: 1.2.0
   resolution: "domain-browser@npm:1.2.0"
@@ -7331,7 +7338,7 @@ __metadata:
     npm-run-all: "npm:^4.1.5"
     prettier: "npm:^2.8.8"
     qunit: "npm:^2.26.0"
-    qunit-dom: "npm:^2.0.0"
+    qunit-dom: "npm:^3.5.0"
     release-it: "npm:^14.14.3"
     release-it-lerna-changelog: "npm:^3.1.0"
     webpack: "npm:^5.113.0"
@@ -14837,15 +14844,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qunit-dom@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "qunit-dom@npm:2.0.0"
+"qunit-dom@npm:^3.5.0":
+  version: 3.6.0
+  resolution: "qunit-dom@npm:3.6.0"
   dependencies:
-    broccoli-funnel: "npm:^3.0.3"
-    broccoli-merge-trees: "npm:^4.2.0"
-    ember-cli-babel: "npm:^7.23.0"
-    ember-cli-version-checker: "npm:^5.1.1"
-  checksum: 10c0/fbefc649c4da185721b40d40878fb08af10a89d3e5650c660a0ddd75e8599ea6126353e5988d501e88d959978f1f7e4f7fc763c5e384354d966a1e74d72e0a66
+    dom-element-descriptors: "npm:^0.5.1"
+  checksum: 10c0/765f0078d7192b032cd26582657967e716a40740314415fcba453e5e405ab6457d6317db955060db1507200b3c1281cf8a7ef45656ec78ddf44dc4991a5e28e2
   languageName: node
   linkType: hard
 
